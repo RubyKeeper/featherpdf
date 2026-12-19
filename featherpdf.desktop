@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=FeatherPDF
+Comment=Легкий просмотрщик PDF, DjVu и комиксов
+Comment[en]=Lightweight PDF, DjVu and comic book viewer
+Exec=featherpdf %f
+Icon=featherpdf
+Type=Application
+Categories=Office;Viewer;
+MimeType=application/pdf;image/vnd.djvu;application/vnd.comicbook+zip;application/vnd.comicbook+rar;application/zip;
