@@ -35,6 +35,44 @@
 
 ---
 
+## Quick Start (Prebuilt Release)
+
+No compilation is required — you can download a prebuilt release, extract it, and start using FeatherPDF right away:
+
+1. Download the latest `.tar.gz` archive from the [GitHub Releases](https://github.com/RubyKeeper/featherpdf/releases) page.
+2. Extract the archive (using your file manager or from the terminal):
+
+   ```bash
+   tar -xzf featherpdf-v*.tar.gz
+   cd featherpdf
+   ```
+
+3. Run `featherpdf` directly from the extracted folder (by double-clicking it or from the terminal):
+
+   ```bash
+   ./featherpdf
+   # or open a document directly:
+   ./featherpdf [file.pdf|file.djvu|comic.cbz]
+   ```
+
+### Optional Desktop Integration
+
+If you also want FeatherPDF in your application menu, file associations, and `~/.local/bin`, run the included script from the extracted folder:
+
+```bash
+./install.sh
+```
+
+To uninstall later:
+
+```bash
+./uninstall.sh
+```
+
+> **Note:** FeatherPDF requires GTK 3 (`libgtk-3`) and Poppler GLib (`libpoppler-glib`), which are preinstalled on most Linux desktop systems. Optional runtime libraries (`libdjvulibre`, if not bundled in `lib/`, and `libarchive`) enable DjVu and comic book archive support.
+
+---
+
 ## Keyboard & Mouse Shortcuts
 
 ### File & Interface
@@ -120,7 +158,9 @@ sudo pacman -S base-devel pkgconf gtk3 poppler-glib djvulibre libarchive
 
 ---
 
-## Building & Installation
+## Building from Source
+
+If you prefer to compile FeatherPDF yourself instead of using a prebuilt release:
 
 ### Build
 
